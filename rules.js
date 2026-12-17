@@ -51,7 +51,7 @@ const decide = (r, k) =>
               "Ready, waiting for the owner",
               "Billing releases need a person even when healthy",
             )
-          : done("Moved to 100% of traffic", r.e + "% errors is under the " + k + "% limit");
+          : done("Moved to 100% of traffic", r.e + "% errors is within the " + k + "% limit");
 
 const run = (limit = project.setting.value) => {
   const seen = {};

@@ -15,7 +15,7 @@ Set **Undo a release when errors pass** to **0.5%**, then **5%**. Follow **R-802
 | Setting | Decision | Reason |
 |---|---|---|
 | 0.5% | Undone, old version kept | 2.4% errors is over the 0.5% limit |
-| 5% | Moved to 100% of traffic | 2.4% errors is under the 5% limit |
+| 5% | Moved to 100% of traffic | 2.4% errors is within the 5% limit |
 
 ## Publication history
 

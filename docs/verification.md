@@ -22,3 +22,7 @@ Run `npm test` using Node.js 20 or newer. The examples assert the expected decis
 4. Reset to **1%**. Compare the default decisions above. Check the page with keyboard controls and reduced motion.
 
 If the graph is missing, confirm the JS and CSS files were copied alongside the HTML. If outcomes differ, check the limit and input order before changing an assertion. No test here certifies a live service or model.
+
+## Featured comparison
+
+Allow a reports release with a 2.4% error rate. Apply each setting, then compare the highlighted R-802 record with its corresponding card. Reset the batch before performing the next check.
